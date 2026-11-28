@@ -22,3 +22,4 @@
     document.getElementById('track').scrollIntoView();
   });
 })();
+alert("You Succesfully register the complaint");
