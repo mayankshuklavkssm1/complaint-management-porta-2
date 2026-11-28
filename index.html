@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Complaint Management Portal</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">Complaint Portal</a>
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#submit">Submit</a></li>
+        <li><a href="#track">Track</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Report a problem. We’ll see it through.</h1>
+    <p>Submit a complaint in a few minutes, get a reference number, and follow its progress until it is resolved.</p>
+    <a class="btn" href="#submit">Submit a complaint</a>
+    <a class="btn ghost" href="#track">Track a complaint</a>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="lead">Every complaint follows the same four stages.</p>
+      <ol class="steps">
+        <li><strong>Submit</strong><span>Describe the issue and choose a category.</span></li>
+        <li><strong>Review</strong><span>The right team checks your complaint within 2 working days.</span></li>
+        <li><strong>Action</strong><span>The team investigates and fixes the problem.</span></li>
+        <li><strong>Resolved</strong><span>You are notified and can reopen if it persists.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="submit">
+    <div class="wrap">
+      <h2>Submit a complaint</h2>
+      <p class="lead">Fields marked with * are required.</p>
+      <form id="complaint-form">
+        <div>
+          <label for="name">Full name *</label>
+          <input id="name" name="name" required autocomplete="name">
+        </div>
+        <div>
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div>
+          <label for="category">Category *</label>
+          <select id="category" name="category" required>
+            <option value="">Choose a category</option>
+            <option>Service quality</option>
+            <option>Billing or payment</option>
+            <option>Staff behaviour</option>
+            <option>Facilities</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option>Normal</option>
+            <option>Urgent</option>
+            <option>Low</option>
+          </select>
+        </div>
+        <div>
+          <label for="date">Date of incident</label>
+          <input id="date" name="date" type="date">
+        </div>
+        <div class="full">
+          <label for="subject">Subject *</label>
+          <input id="subject" name="subject" required maxlength="100">
+        </div>
+        <div class="full">
+          <label for="details">What happened? *</label>
+          <textarea id="details" name="details" required minlength="20"></textarea>
+          <p class="hint">Include names, places and times. Minimum 20 characters.</p>
+        </div>
+        <div class="full">
+          <button class="btn" type="submit">Submit complaint</button>
+        </div>
+      </form>
+      <p id="received" class="notice" role="status"></p>
+    </div>
+  </section>
+
+  <section id="track">
+    <div class="wrap">
+      <h2>Track your complaint</h2>
+      <p class="lead">Complaints you submit appear here. This list resets when the page is refreshed.</p>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>Reference</th><th>Subject</th><th>Category</th><th>Updated</th><th>Status</th></tr></thead>
+          <tbody id="list">
+            <tr id="empty-row"><td colspan="5">No complaints yet. Submit one above and it will show up here.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Need help?</h2>
+      <p class="lead">Email <a href="mailto:support@example.com">support@example.com</a> or call 1800-000-000, Monday to Friday, 9 am to 5 pm.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Complaint Management Portal. Your details are used only to resolve your complaint.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
